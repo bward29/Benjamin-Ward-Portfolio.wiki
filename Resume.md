@@ -1,8 +1,10 @@
-`Benjamin C. Ward
+### ## # `Benjamin C. Ward
 (330) 440-3605 • benjamincward9@gmail.com • New Philadelphia, OH - https://www.linkedin.com/in/benjamin-ward9
 EDUCATION
 Kent State University at Stark
 Bachelor of Arts in Computer Science
+<img width="543" alt="Resume" src="https://github.com/user-attachments/assets/84d22959-1098-4f3f-a9a8-f05cb9100e4a">
+
 • Cumulative GPA: 3.50/4.00
 • Major GPA: 3.77/4.00
 • Choose Ohio First-Computer Science Scholar
