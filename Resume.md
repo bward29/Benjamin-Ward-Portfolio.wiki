@@ -1,4 +1,4 @@
-Benjamin C. Ward
+`Benjamin C. Ward
 (330) 440-3605 • benjamincward9@gmail.com • New Philadelphia, OH - https://www.linkedin.com/in/benjamin-ward9
 EDUCATION
 Kent State University at Stark
@@ -40,4 +40,4 @@ June 2023-August 2023 Lakeside Marblehead, OH
 July 2023-Present Kyiv, Ukraine (Remote)
 • In this program, I informally practice English with kids and adults in Ukraine to help them improve their skills. This program helps connect Ukrainians to the world, supporting Ukraine's post-war reconstruction.
 Volunteer January 2015-Present Special Olympics of Tuscarawas County New Philadelphia, OH
-• Actively participated in community clean-up and enrichment projects, contributing to local, environmental, and social improvements. • Engaged in multiple philanthropy events, helping to raise funds for various charitable organizations.
+• Actively participated in community clean-up and enrichment projects, contributing to local, environmental, and social improvements. • Engaged in multiple philanthropy events, helping to raise funds for various charitable organizations.`
